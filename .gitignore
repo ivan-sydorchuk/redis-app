@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# environment — contains secrets, never commit
+.env
+
+# NestJS debug logs
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
